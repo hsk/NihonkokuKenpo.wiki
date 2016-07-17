@@ -1,6 +1,7 @@
 Welcome to the NihonkokuKenpo wiki!
 
 改憲について考える。wikiです。
+改憲だけじゃなくて、思いついた政策などを書いてまとめてみます。
 
 自民党改憲草案Q&A
 
