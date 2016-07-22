@@ -1,7 +1,6 @@
-Welcome to the NihonkokuKenpo wiki!
 
 改憲について考える。wikiです。
-改憲だけじゃなくて、思いついた政策などを書いてまとめてみます。
+また、hskが考える政治の問題をまとめてみます。
 
 自民党改憲草案Q&A
 
